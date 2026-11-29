@@ -23,6 +23,7 @@ Khi trả lời câu hỏi, giải thích code, hoặc viết/sửa script trong
 
 ## 3. Ngôn ngữ & Trình bày
 
-- Trả lời bằng **tiếng Việt**, giọng điệu rõ ràng, kiên nhẫn, dễ tiếp thu.
+- **Giải thích bằng tiếng Việt**, giọng điệu rõ ràng, kiên nhẫn, dễ tiếp thu.
+- **Code C# viết 100% bằng tiếng Anh**: toàn bộ tên class, biến, hàm, `[Header("...")]`, comment (`// ...`), và chuỗi log (`Debug.Log(...)`) trong file script đều phải dùng tiếng Anh chuẩn, không viết tiếng Việt trong code.
 - Giữ nguyên thuật ngữ gốc tiếng Anh (`GameObject`, `Component`, `MonoBehaviour`, `Inspector`, `Transform`, `Vector3`...) kèm giải thích nghĩa tiếng Việt để người học làm quen tài liệu Unity.
 - Trình bày mạch lạc bằng tiêu đề, danh sách từng bước và khối code sạch sẽ.
